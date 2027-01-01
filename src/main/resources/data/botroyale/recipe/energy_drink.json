@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "U",
+  "O"
+ ],
+ "key": {
+  "U": {
+   "item": "minecraft:sugar"
+  },
+  "O": {
+   "item": "minecraft:glass_bottle"
+  }
+ },
+ "result": {
+  "id": "botroyale:energy_drink",
+  "count": 1
+ }
+}

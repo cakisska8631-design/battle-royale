@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "LLL",
+  "III"
+ ],
+ "key": {
+  "I": {
+   "item": "minecraft:iron_ingot"
+  },
+  "L": {
+   "item": "minecraft:slime_ball"
+  }
+ },
+ "result": {
+  "id": "botroyale:jump_pad",
+  "count": 1
+ }
+}

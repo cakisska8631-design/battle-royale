@@ -1,0 +1,32 @@
+{
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "minecraft:iron_ingot"
+     }
+    ]
+   }
+  },
+  "done": {
+   "trigger": "minecraft:recipe_unlocked",
+   "conditions": {
+    "recipe": "botroyale:long_spear"
+   }
+  }
+ },
+ "requirements": [
+  [
+   "has",
+   "done"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "botroyale:long_spear"
+  ]
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "WPW"
+ ],
+ "key": {
+  "P": {
+   "item": "minecraft:paper"
+  },
+  "W": {
+   "item": "minecraft:white_wool"
+  }
+ },
+ "result": {
+  "id": "botroyale:bandage",
+  "count": 1
+ }
+}

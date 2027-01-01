@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "BBB",
+  "BSB",
+  " S "
+ ],
+ "key": {
+  "B": {
+   "item": "minecraft:iron_block"
+  },
+  "S": {
+   "item": "minecraft:stick"
+  }
+ },
+ "result": {
+  "id": "botroyale:war_hammer",
+  "count": 1
+ }
+}

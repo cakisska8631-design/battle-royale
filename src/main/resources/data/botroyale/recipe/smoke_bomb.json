@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "C",
+  "N"
+ ],
+ "key": {
+  "C": {
+   "item": "minecraft:coal"
+  },
+  "N": {
+   "item": "minecraft:gunpowder"
+  }
+ },
+ "result": {
+  "id": "botroyale:smoke_bomb",
+  "count": 1
+ }
+}

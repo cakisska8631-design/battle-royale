@@ -1,0 +1,23 @@
+{
+ "schemaVersion": 1,
+ "id": "botroyale",
+ "version": "1.0.0",
+ "name": "봇 배틀로얄",
+ "icon": "assets/botroyale/icon.png",
+ "entrypoints": {
+  "main": [
+   "kr.br.BrMod"
+  ],
+  "client": [
+   "kr.br.BrClient"
+  ]
+ },
+ "mixins": [
+  "botroyale.mixins.json"
+ ],
+ "depends": {
+  "minecraft": "1.21.1",
+  "fabricloader": ">=0.16.0",
+  "fabric-api": "*"
+ }
+}

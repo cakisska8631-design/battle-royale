@@ -1,0 +1,17 @@
+{
+ "skill": {
+  "sounds": [
+   "botroyale:skill"
+  ]
+ },
+ "start": {
+  "sounds": [
+   "botroyale:start"
+  ]
+ },
+ "win": {
+  "sounds": [
+   "botroyale:win"
+  ]
+ }
+}
