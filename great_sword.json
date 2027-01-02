@@ -1,32 +1,20 @@
 {
- "parent": "minecraft:recipes/root",
- "criteria": {
-  "has": {
-   "trigger": "minecraft:inventory_changed",
-   "conditions": {
-    "items": [
-     {
-      "items": "minecraft:iron_block"
-     }
-    ]
-   }
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " B ",
+  " B ",
+  "BSB"
+ ],
+ "key": {
+  "B": {
+   "item": "minecraft:iron_block"
   },
-  "done": {
-   "trigger": "minecraft:recipe_unlocked",
-   "conditions": {
-    "recipe": "botroyale:great_sword"
-   }
+  "S": {
+   "item": "minecraft:stick"
   }
  },
- "requirements": [
-  [
-   "has",
-   "done"
-  ]
- ],
- "rewards": {
-  "recipes": [
-   "botroyale:great_sword"
-  ]
+ "result": {
+  "id": "botroyale:great_sword",
+  "count": 1
  }
 }

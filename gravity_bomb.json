@@ -1,32 +1,18 @@
 {
- "parent": "minecraft:recipes/root",
- "criteria": {
-  "has": {
-   "trigger": "minecraft:inventory_changed",
-   "conditions": {
-    "items": [
-     {
-      "items": "minecraft:amethyst_shard"
-     }
-    ]
-   }
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "minecraft:amethyst_shard"
   },
-  "done": {
-   "trigger": "minecraft:recipe_unlocked",
-   "conditions": {
-    "recipe": "botroyale:gravity_bomb"
-   }
+  {
+   "item": "minecraft:iron_ingot"
+  },
+  {
+   "item": "minecraft:iron_ingot"
   }
- },
- "requirements": [
-  [
-   "has",
-   "done"
-  ]
  ],
- "rewards": {
-  "recipes": [
-   "botroyale:gravity_bomb"
-  ]
+ "result": {
+  "id": "botroyale:gravity_bomb",
+  "count": 1
  }
 }

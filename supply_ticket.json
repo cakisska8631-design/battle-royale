@@ -1,32 +1,18 @@
 {
- "parent": "minecraft:recipes/root",
- "criteria": {
-  "has": {
-   "trigger": "minecraft:inventory_changed",
-   "conditions": {
-    "items": [
-     {
-      "items": "minecraft:paper"
-     }
-    ]
-   }
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "minecraft:paper"
   },
-  "done": {
-   "trigger": "minecraft:recipe_unlocked",
-   "conditions": {
-    "recipe": "botroyale:supply_ticket"
-   }
+  {
+   "item": "minecraft:iron_ingot"
+  },
+  {
+   "item": "minecraft:iron_ingot"
   }
- },
- "requirements": [
-  [
-   "has",
-   "done"
-  ]
  ],
- "rewards": {
-  "recipes": [
-   "botroyale:supply_ticket"
-  ]
+ "result": {
+  "id": "botroyale:supply_ticket",
+  "count": 1
  }
 }

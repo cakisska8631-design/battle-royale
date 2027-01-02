@@ -1,32 +1,18 @@
 {
- "parent": "minecraft:recipes/root",
- "criteria": {
-  "has": {
-   "trigger": "minecraft:inventory_changed",
-   "conditions": {
-    "items": [
-     {
-      "items": "minecraft:glistering_melon_slice"
-     }
-    ]
-   }
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "minecraft:glistering_melon_slice"
   },
-  "done": {
-   "trigger": "minecraft:recipe_unlocked",
-   "conditions": {
-    "recipe": "botroyale:heal_drone"
-   }
+  {
+   "item": "minecraft:iron_ingot"
+  },
+  {
+   "item": "minecraft:iron_ingot"
   }
- },
- "requirements": [
-  [
-   "has",
-   "done"
-  ]
  ],
- "rewards": {
-  "recipes": [
-   "botroyale:heal_drone"
-  ]
+ "result": {
+  "id": "botroyale:heal_drone",
+  "count": 1
  }
 }

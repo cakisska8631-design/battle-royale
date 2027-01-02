@@ -1,32 +1,18 @@
 {
- "parent": "minecraft:recipes/root",
- "criteria": {
-  "has": {
-   "trigger": "minecraft:inventory_changed",
-   "conditions": {
-    "items": [
-     {
-      "items": "minecraft:turtle_scute"
-     }
-    ]
-   }
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "minecraft:turtle_scute"
   },
-  "done": {
-   "trigger": "minecraft:recipe_unlocked",
-   "conditions": {
-    "recipe": "botroyale:dive_helmet"
-   }
+  {
+   "item": "minecraft:iron_ingot"
+  },
+  {
+   "item": "minecraft:iron_ingot"
   }
- },
- "requirements": [
-  [
-   "has",
-   "done"
-  ]
  ],
- "rewards": {
-  "recipes": [
-   "botroyale:dive_helmet"
-  ]
+ "result": {
+  "id": "botroyale:dive_helmet",
+  "count": 1
  }
 }

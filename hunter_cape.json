@@ -1,32 +1,18 @@
 {
- "parent": "minecraft:recipes/root",
- "criteria": {
-  "has": {
-   "trigger": "minecraft:inventory_changed",
-   "conditions": {
-    "items": [
-     {
-      "items": "minecraft:spider_eye"
-     }
-    ]
-   }
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  {
+   "item": "minecraft:spider_eye"
   },
-  "done": {
-   "trigger": "minecraft:recipe_unlocked",
-   "conditions": {
-    "recipe": "botroyale:hunter_cape"
-   }
+  {
+   "item": "minecraft:iron_ingot"
+  },
+  {
+   "item": "minecraft:iron_ingot"
   }
- },
- "requirements": [
-  [
-   "has",
-   "done"
-  ]
  ],
- "rewards": {
-  "recipes": [
-   "botroyale:hunter_cape"
-  ]
+ "result": {
+  "id": "botroyale:hunter_cape",
+  "count": 1
  }
 }

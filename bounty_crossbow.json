@@ -1,32 +1,23 @@
 {
- "parent": "minecraft:recipes/root",
- "criteria": {
-  "has": {
-   "trigger": "minecraft:inventory_changed",
-   "conditions": {
-    "items": [
-     {
-      "items": "minecraft:gold_ingot"
-     }
-    ]
-   }
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "ISI",
+  " S ",
+  " G "
+ ],
+ "key": {
+  "I": {
+   "item": "minecraft:iron_ingot"
   },
-  "done": {
-   "trigger": "minecraft:recipe_unlocked",
-   "conditions": {
-    "recipe": "botroyale:bounty_crossbow"
-   }
+  "G": {
+   "item": "minecraft:gold_ingot"
+  },
+  "S": {
+   "item": "minecraft:stick"
   }
  },
- "requirements": [
-  [
-   "has",
-   "done"
-  ]
- ],
- "rewards": {
-  "recipes": [
-   "botroyale:bounty_crossbow"
-  ]
+ "result": {
+  "id": "botroyale:bounty_crossbow",
+  "count": 1
  }
 }

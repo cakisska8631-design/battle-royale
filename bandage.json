@@ -1,32 +1,18 @@
 {
- "parent": "minecraft:recipes/root",
- "criteria": {
-  "has": {
-   "trigger": "minecraft:inventory_changed",
-   "conditions": {
-    "items": [
-     {
-      "items": "minecraft:paper"
-     }
-    ]
-   }
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "WPW"
+ ],
+ "key": {
+  "P": {
+   "item": "minecraft:paper"
   },
-  "done": {
-   "trigger": "minecraft:recipe_unlocked",
-   "conditions": {
-    "recipe": "botroyale:bandage"
-   }
+  "W": {
+   "item": "minecraft:white_wool"
   }
  },
- "requirements": [
-  [
-   "has",
-   "done"
-  ]
- ],
- "rewards": {
-  "recipes": [
-   "botroyale:bandage"
-  ]
+ "result": {
+  "id": "botroyale:bandage",
+  "count": 1
  }
 }

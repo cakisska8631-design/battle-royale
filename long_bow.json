@@ -1,32 +1,20 @@
 {
- "parent": "minecraft:recipes/root",
- "criteria": {
-  "has": {
-   "trigger": "minecraft:inventory_changed",
-   "conditions": {
-    "items": [
-     {
-      "items": "minecraft:stick"
-     }
-    ]
-   }
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " ST",
+  "S T",
+  " ST"
+ ],
+ "key": {
+  "T": {
+   "item": "minecraft:string"
   },
-  "done": {
-   "trigger": "minecraft:recipe_unlocked",
-   "conditions": {
-    "recipe": "botroyale:long_bow"
-   }
+  "S": {
+   "item": "minecraft:stick"
   }
  },
- "requirements": [
-  [
-   "has",
-   "done"
-  ]
- ],
- "rewards": {
-  "recipes": [
-   "botroyale:long_bow"
-  ]
+ "result": {
+  "id": "botroyale:long_bow",
+  "count": 1
  }
 }

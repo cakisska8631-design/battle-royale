@@ -1,32 +1,20 @@
 {
- "parent": "minecraft:recipes/root",
- "criteria": {
-  "has": {
-   "trigger": "minecraft:inventory_changed",
-   "conditions": {
-    "items": [
-     {
-      "items": "minecraft:iron_ingot"
-     }
-    ]
-   }
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "III",
+  "IPI",
+  " I "
+ ],
+ "key": {
+  "I": {
+   "item": "minecraft:iron_ingot"
   },
-  "done": {
-   "trigger": "minecraft:recipe_unlocked",
-   "conditions": {
-    "recipe": "botroyale:great_shield"
-   }
+  "P": {
+   "item": "minecraft:paper"
   }
  },
- "requirements": [
-  [
-   "has",
-   "done"
-  ]
- ],
- "rewards": {
-  "recipes": [
-   "botroyale:great_shield"
-  ]
+ "result": {
+  "id": "botroyale:great_shield",
+  "count": 1
  }
 }

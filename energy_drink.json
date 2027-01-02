@@ -1,32 +1,19 @@
 {
- "parent": "minecraft:recipes/root",
- "criteria": {
-  "has": {
-   "trigger": "minecraft:inventory_changed",
-   "conditions": {
-    "items": [
-     {
-      "items": "minecraft:glass_bottle"
-     }
-    ]
-   }
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "U",
+  "O"
+ ],
+ "key": {
+  "U": {
+   "item": "minecraft:sugar"
   },
-  "done": {
-   "trigger": "minecraft:recipe_unlocked",
-   "conditions": {
-    "recipe": "botroyale:energy_drink"
-   }
+  "O": {
+   "item": "minecraft:glass_bottle"
   }
  },
- "requirements": [
-  [
-   "has",
-   "done"
-  ]
- ],
- "rewards": {
-  "recipes": [
-   "botroyale:energy_drink"
-  ]
+ "result": {
+  "id": "botroyale:energy_drink",
+  "count": 1
  }
 }

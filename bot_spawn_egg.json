@@ -1,32 +1,23 @@
 {
- "parent": "minecraft:recipes/root",
- "criteria": {
-  "has": {
-   "trigger": "minecraft:inventory_changed",
-   "conditions": {
-    "items": [
-     {
-      "items": "minecraft:egg"
-     }
-    ]
-   }
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "IRI",
+  "IEI",
+  "III"
+ ],
+ "key": {
+  "I": {
+   "item": "minecraft:iron_ingot"
   },
-  "done": {
-   "trigger": "minecraft:recipe_unlocked",
-   "conditions": {
-    "recipe": "botroyale:bot_spawn_egg"
-   }
+  "R": {
+   "item": "minecraft:redstone"
+  },
+  "E": {
+   "item": "minecraft:egg"
   }
  },
- "requirements": [
-  [
-   "has",
-   "done"
-  ]
- ],
- "rewards": {
-  "recipes": [
-   "botroyale:bot_spawn_egg"
-  ]
+ "result": {
+  "id": "botroyale:bot_spawn_egg",
+  "count": 1
  }
 }
