@@ -1,6 +1,32 @@
 {
- "parent": "minecraft:item/generated",
- "textures": {
-  "layer0": "botroyale:item/revive_charm"
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "minecraft:totem_of_undying"
+     }
+    ]
+   }
+  },
+  "done": {
+   "trigger": "minecraft:recipe_unlocked",
+   "conditions": {
+    "recipe": "botroyale:revive_charm"
+   }
+  }
+ },
+ "requirements": [
+  [
+   "has",
+   "done"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "botroyale:revive_charm"
+  ]
  }
 }

@@ -1,6 +1,32 @@
 {
- "parent": "minecraft:item/generated",
- "textures": {
-  "layer0": "botroyale:item/cloak"
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "minecraft:fermented_spider_eye"
+     }
+    ]
+   }
+  },
+  "done": {
+   "trigger": "minecraft:recipe_unlocked",
+   "conditions": {
+    "recipe": "botroyale:cloak"
+   }
+  }
+ },
+ "requirements": [
+  [
+   "has",
+   "done"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "botroyale:cloak"
+  ]
  }
 }

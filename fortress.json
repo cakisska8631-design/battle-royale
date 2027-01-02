@@ -1,6 +1,32 @@
 {
- "parent": "minecraft:item/generated",
- "textures": {
-  "layer0": "botroyale:item/fortress"
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "minecraft:stone_bricks"
+     }
+    ]
+   }
+  },
+  "done": {
+   "trigger": "minecraft:recipe_unlocked",
+   "conditions": {
+    "recipe": "botroyale:fortress"
+   }
+  }
+ },
+ "requirements": [
+  [
+   "has",
+   "done"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "botroyale:fortress"
+  ]
  }
 }

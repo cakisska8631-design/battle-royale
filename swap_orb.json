@@ -1,6 +1,32 @@
 {
- "parent": "minecraft:item/generated",
- "textures": {
-  "layer0": "botroyale:item/swap_orb"
+ "parent": "minecraft:recipes/root",
+ "criteria": {
+  "has": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": "minecraft:ender_pearl"
+     }
+    ]
+   }
+  },
+  "done": {
+   "trigger": "minecraft:recipe_unlocked",
+   "conditions": {
+    "recipe": "botroyale:swap_orb"
+   }
+  }
+ },
+ "requirements": [
+  [
+   "has",
+   "done"
+  ]
+ ],
+ "rewards": {
+  "recipes": [
+   "botroyale:swap_orb"
+  ]
  }
 }
